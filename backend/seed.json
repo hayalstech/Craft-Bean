@@ -1,0 +1,149 @@
+{
+  "products": [
+    {
+      "title": "Ethiopian Yirgacheffe",
+      "subtitle": "High-altitude heirloom beans with distinct floral clarity.",
+      "description": "A light-bodied coffee with vibrant acidity and a tea-like finish.",
+      "is_giftcard": false,
+      "discountable": true,
+      "images": [
+        "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&w=800&q=75",
+        "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&w=800&q=75"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&w=800&q=75",
+      "handle": "ethiopian-yirgacheffe",
+      "status": "published",
+      "options": [{ "title": "Weight" }],
+      "metadata": {
+        "origin": "Yirgacheffe, Ethiopia",
+        "roast_level": "Light",
+        "tasting_notes": ["Floral", "Lemon", "Honey"]
+      },
+      "variants": [
+        { "title": "250g", "inventory_quantity": 50, "prices": [{ "amount": 2200, "currency_code": "usd" }], "options": { "Weight": "250g" } },
+        { "title": "500g", "inventory_quantity": 30, "prices": [{ "amount": 4000, "currency_code": "usd" }], "options": { "Weight": "500g" } },
+        { "title": "1kg", "inventory_quantity": 20, "prices": [{ "amount": 7500, "currency_code": "usd" }], "options": { "Weight": "1kg" } }
+      ]
+    },
+    {
+      "title": "Colombian Supremo",
+      "subtitle": "A classic medium roast with a smooth, balanced profile.",
+      "description": "Notes of caramel and toasted nuts with a crisp apple acidity.",
+      "is_giftcard": false,
+      "discountable": true,
+      "images": [
+        "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&w=800&q=75"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1580915411954-282cb1b0d780?auto=format&w=800&q=75",
+      "handle": "colombian-supremo",
+      "status": "published",
+      "options": [{ "title": "Weight" }],
+      "metadata": {
+        "origin": "Colombia",
+        "roast_level": "Medium",
+        "tasting_notes": ["Caramel", "Nutty", "Apple"]
+      },
+      "variants": [
+        { "title": "250g", "inventory_quantity": 50, "prices": [{ "amount": 1800, "currency_code": "usd" }], "options": { "Weight": "250g" } },
+        { "title": "500g", "inventory_quantity": 30, "prices": [{ "amount": 3200, "currency_code": "usd" }], "options": { "Weight": "500g" } },
+        { "title": "1kg", "inventory_quantity": 20, "prices": [{ "amount": 6000, "currency_code": "usd" }], "options": { "Weight": "1kg" } }
+      ]
+    },
+    {
+      "title": "Sumatra Mandheling",
+      "subtitle": "A heavy-bodied dark roast with low acidity.",
+      "description": "Rich, earthy flavors with hints of cedar and baking spices.",
+      "is_giftcard": false,
+      "discountable": true,
+      "images": [
+        "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&w=800&q=75"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&w=800&q=75",
+      "handle": "sumatra-mandheling",
+      "status": "published",
+      "options": [{ "title": "Weight" }],
+      "metadata": {
+        "origin": "Indonesia",
+        "roast_level": "Dark",
+        "tasting_notes": ["Earthy", "Spicy", "Cedar"]
+      },
+      "variants": [
+        { "title": "250g", "inventory_quantity": 50, "prices": [{ "amount": 2000, "currency_code": "usd" }], "options": { "Weight": "250g" } },
+        { "title": "500g", "inventory_quantity": 30, "prices": [{ "amount": 3600, "currency_code": "usd" }], "options": { "Weight": "500g" } },
+        { "title": "1kg", "inventory_quantity": 20, "prices": [{ "amount": 6800, "currency_code": "usd" }], "options": { "Weight": "1kg" } }
+      ]
+    },
+    {
+      "title": "House Espresso Blend",
+      "subtitle": "Our signature blend designed for the perfect shot.",
+      "description": "Full-bodied with a thick crema, featuring notes of dark chocolate and mixed berries.",
+      "is_giftcard": false,
+      "discountable": true,
+      "images": [
+        "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&w=800&q=75"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&w=800&q=75",
+      "handle": "house-espresso-blend",
+      "status": "published",
+      "options": [{ "title": "Weight" }],
+      "metadata": {
+        "origin": "Multi-Region",
+        "roast_level": "Med-Dark",
+        "tasting_notes": ["Chocolate", "Molasses", "Berries"]
+      },
+      "variants": [
+        { "title": "250g", "inventory_quantity": 100, "prices": [{ "amount": 1900, "currency_code": "usd" }], "options": { "Weight": "250g" } },
+        { "title": "500g", "inventory_quantity": 50, "prices": [{ "amount": 3400, "currency_code": "usd" }], "options": { "Weight": "500g" } },
+        { "title": "1kg", "inventory_quantity": 30, "prices": [{ "amount": 6400, "currency_code": "usd" }], "options": { "Weight": "1kg" } }
+      ]
+    },
+    {
+      "title": "Decaf Swiss Water Process",
+      "subtitle": "All the flavor, none of the caffeine.",
+      "description": "Chemical-free decaffeination that preserves the coffee's natural malt and cocoa notes.",
+      "is_giftcard": false,
+      "discountable": true,
+      "images": [
+        "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&w=800&q=75"
+      ],
+      "thumbnail": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&w=800&q=75",
+      "handle": "decaf-swiss-water",
+      "status": "published",
+      "options": [{ "title": "Weight" }],
+      "metadata": {
+        "origin": "Central America",
+        "roast_level": "Medium",
+        "tasting_notes": ["Malt", "Cocoa", "Smooth"]
+      },
+      "variants": [
+        { "title": "250g", "inventory_quantity": 50, "prices": [{ "amount": 2100, "currency_code": "usd" }], "options": { "Weight": "250g" } },
+        { "title": "500g", "inventory_quantity": 30, "prices": [{ "amount": 3800, "currency_code": "usd" }], "options": { "Weight": "500g" } },
+        { "title": "1kg", "inventory_quantity": 20, "prices": [{ "amount": 7200, "currency_code": "usd" }], "options": { "Weight": "1kg" } }
+      ]
+    },
+    {
+      "title": "Costa Rica Geisha (Limited Release)",
+      "subtitle": "The champagne of coffees.",
+      "description": "Rare and exclusive Geisha variety with complex floral aromatics and a clean, silky finish.",
+      "handle": "costa-rica-geisha",
+      "status": "published",
+      "options": [{ "title": "Weight" }],
+      "metadata": {
+        "origin": "Tarrazú, Costa Rica",
+        "roast_level": "Light",
+        "tasting_notes": ["Jasmine", "Bergamot", "Peach"]
+      },
+      "variants": [
+        { "title": "250g", "inventory_quantity": 15, "prices": [{ "amount": 4500, "currency_code": "usd" }], "options": { "Weight": "250g" } }
+      ],
+      "images": ["https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&w=800&q=75"],
+      "thumbnail": "https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&w=800&q=75"
+    }
+  ],
+  "collections": [
+    { "title": "Single Origin", "handle": "single-origin" },
+    { "title": "Blends", "handle": "blends" },
+    { "title": "Decaf", "handle": "decaf" },
+    { "title": "Limited Release", "handle": "limited-release" }
+  ]
+}

@@ -1,0 +1,17 @@
+# Root .gitignore
+node_modules/
+.DS_Store
+.env
+.env.local
+.env.*.local
+
+# Frontend
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env.local
+
+# Backend
+backend/dist/
+backend/medusa-config.js.map
+backend/.env
